@@ -67,10 +67,10 @@ and continuous learning.
 </p>
 
 <p align="center">
-  <a href="https://www.last.fm/user/Allison399" target="_blank" rel="noopener noreferrer">
+  <a href="https://github.com/AllisonG399/Sonorune" target="_blank" rel="noopener noreferrer">
     <img
-      src="./assets/currently-listening.svg"
-      alt="Currently listening on Last.fm"
+      src="https://raw.githubusercontent.com/AllisonG399/AllisonG399/music-card/assets/currently-listening.svg"
+      alt="What I'm listening to, recorded by Sonorune"
       width="550"
     />
   </a>
