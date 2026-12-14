@@ -62,11 +62,8 @@ const CODE_EXTENSIONS = new Set([
   ".sass",
   ".less",
 
-  // Data / markup
+  // Markup
   ".xml",
-  ".json",
-  ".yaml",
-  ".yml",
 
   // SQL
   ".sql",
@@ -104,10 +101,6 @@ const CODE_EXTENSIONS = new Set([
 
   // PowerShell
   ".ps1",
-
-  // Markdown / documentation
-  ".md",
-  ".mdx",
 ]);
 
 /*
@@ -133,6 +126,7 @@ const EXCLUDED_DIRECTORIES = new Set([
   ".gradle",
   ".idea",
   ".vscode",
+  "vendor",
 ]);
 
 /*
@@ -399,6 +393,17 @@ esac
 
       if (
         EXCLUDED_FILES.has(filename)
+      ) {
+        continue;
+      }
+
+      /*
+       * Skip minified files. These are build
+       * output or third-party libraries, not
+       * hand-written code.
+       */
+      if (
+        /\.min\.(js|css)$/i.test(filename)
       ) {
         continue;
       }
