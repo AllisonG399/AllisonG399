@@ -49,7 +49,7 @@ and continuous learning.
     />
   </a>
 
-  <a href="mailto:ahorn301@gmail.com">
+  <a href="mailto:adgolden301@gmail.com">
       <img
         src="./assets/github-email.png"
         alt="Send me an email"
