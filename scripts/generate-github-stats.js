@@ -64,6 +64,7 @@ const CODE_EXTENSIONS = new Set([
 
   // Markup
   ".xml",
+  ".fxml",
 
   // SQL
   ".sql",
